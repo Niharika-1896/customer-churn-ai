@@ -1,0 +1,8 @@
+{
+  "classification_threshold": 0.55,
+  "risk_low_max": 0.3,
+  "risk_medium_max": 0.6,
+  "selected_architecture": "B_128_64_32_lr0.0005",
+  "selected_class_weight_mode": "balanced",
+  "input_dim": 54
+}
